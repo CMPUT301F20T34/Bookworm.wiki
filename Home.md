@@ -11,4 +11,4 @@
 ## Deliverables:
 * Product Backlog
 * User Interface Mockups and Storyboard Sequences
-* Object-Oriented Analysis
+* [Object-Oriented Analysis](https://github.com/CMPUT301F20T34/Bookworm/wiki/Object-Oriented-Analysis)

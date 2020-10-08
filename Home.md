@@ -1,6 +1,6 @@
-Welcome to the Bookworm wiki!
+# Welcome to the Bookworm wiki!
 
-Tasks for October 8th:
+## Tasks for October 8th:
 * Paul - 
 * Harrison - Working on UML Diagrams
 * Daniel - 

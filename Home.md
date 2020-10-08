@@ -5,5 +5,5 @@ Tasks for October 8th:
 * Harrison - Working on UML Diagrams
 * Daniel - 
 * Arthur - 
-* Ethereal - 
+* Yuheng - Working on Design
 * Peisong - 

@@ -7,3 +7,8 @@
 * Arthur - 
 * Yuheng - Working on Design
 * Peisong - 
+
+## Deliverables:
+* Product Backlog
+* User Interface Mockups and Storyboard Sequences
+* Object-Oriented Analysis

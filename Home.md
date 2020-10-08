@@ -8,7 +8,7 @@
 * Yuheng - Working on Design
 * Peisong - 
 
-## Deliverables:
+## Project Part 2 Deliverables:
 * Product Backlog
 * User Interface Mockups and Storyboard Sequences
 * [Object-Oriented Analysis](https://github.com/CMPUT301F20T34/Bookworm/wiki/Object-Oriented-Analysis)

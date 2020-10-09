@@ -6,7 +6,7 @@
 * Daniel - 
 * Arthur - Working on Product Backlog
 * Yuheng - Working on Design
-* Peisong - 
+* Peisong - Working on storyboard sequences
 
 ## Project Part 2 Deliverables:
 * Product Backlog

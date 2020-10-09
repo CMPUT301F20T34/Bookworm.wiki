@@ -4,7 +4,7 @@
 * Paul - 
 * Harrison - Working on UML Diagrams
 * Daniel - 
-* Arthur - 
+* Arthur - Working on Product Backlog
 * Yuheng - Working on Design
 * Peisong - 
 

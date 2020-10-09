@@ -1,7 +1,7 @@
 # Welcome to the Bookworm wiki!
 
 ## Tasks for October 8th:
-* Paul - 
+* Paul - Working on User Stories & Project Requirements
 * Harrison - Working on UML Diagrams
 * Daniel - 
 * Arthur - Working on Product Backlog

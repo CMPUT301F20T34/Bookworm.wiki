@@ -3,7 +3,7 @@
 ## Tasks for October 8th:
 * Paul - Working on User Stories & Project Requirements
 * Harrison - Working on UML Diagrams
-* Daniel - 
+* Daniel - Working on UML Diagrams with Harrison
 * Arthur - Working on Product Backlog
 * Yuheng - Working on Design
 * Peisong - Working on storyboard sequences

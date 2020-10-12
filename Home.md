@@ -5,7 +5,7 @@
 * Harrison - Working on UML Diagrams
 * Daniel - Working on UML Diagrams with Harrison
 * Arthur - Working on Product Backlog
-* Yuheng - Working on Design
+* Yuheng - Working on User Interface Mockups
 * Peisong - Working on storyboard sequences
 
 ## Project Part 2 Deliverables:

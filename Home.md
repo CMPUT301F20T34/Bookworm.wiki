@@ -10,7 +10,7 @@
 
 ## Project Part 2 Deliverables:
 * [Product Backlog](https://github.com/CMPUT301F20T34/Bookworm/projects/3)
-* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T34/Bookworm/tree/master/images)
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T34/Bookworm/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/CMPUT301F20T34/Bookworm/wiki/Object-Oriented-Analysis)
 
 ## Tasks for October 21st

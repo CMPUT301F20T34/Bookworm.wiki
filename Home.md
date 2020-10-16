@@ -14,7 +14,7 @@
 * [Object-Oriented Analysis](https://github.com/CMPUT301F20T34/Bookworm/wiki/Object-Oriented-Analysis)
 
 ## Tasks for October 21st
-* Paul
+* Paul - US 02.01.01 User Username & Contact Info
 * Harrison
 * Daniel
 * Arthur

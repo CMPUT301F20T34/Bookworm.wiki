@@ -1,8 +1,8 @@
 # Welcome to the Bookworm wiki!
 
-## Tasks for October 8th:
+## Individual Tasks:
 * Paul - Working on User Stories & Project Requirements
-* Harrison - Working on UML Diagrams
+* Harrison - Worked on UML Diagrams and reviewed product backlog
 * Daniel - Working on UML Diagrams with Harrison
 * Arthur - Working on Product Backlog
 * Yuheng - Working on User Interface Mockups

@@ -15,7 +15,7 @@
 
 ## Tasks for October 21st
 * Paul - US 02.01.01 User Username & Contact Info
-* Harrison
+* Harrison - Extra #1: Firestore Schema & Connection
 * Daniel
 * Arthur
 * Yuheng

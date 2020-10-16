@@ -13,7 +13,7 @@
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T34/Bookworm/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/CMPUT301F20T34/Bookworm/wiki/Object-Oriented-Analysis)
 
-## Tasks for October 21st
+## Tasks for October 22nd
 * Paul - US 02.01.01 User Username & Contact Info
 * Harrison - Extra #1: Firestore Schema & Connection
 * Daniel

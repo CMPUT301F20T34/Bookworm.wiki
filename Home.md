@@ -9,6 +9,6 @@
 * Peisong - Working on storyboard sequences
 
 ## Project Part 2 Deliverables:
-* Product Backlog
+* [Product Backlog](https://github.com/CMPUT301F20T34/Bookworm/projects/3)
 * User Interface Mockups and Storyboard Sequences
 * [Object-Oriented Analysis](https://github.com/CMPUT301F20T34/Bookworm/wiki/Object-Oriented-Analysis)

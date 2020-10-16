@@ -1,8 +1,8 @@
 # Welcome to the Bookworm wiki!
 
-## Individual Tasks:
+## Tasks for October 8th:
 * Paul - Working on User Stories & Project Requirements
-* Harrison - Worked on UML Diagrams and reviewed product backlog
+* Harrison - Working on UML Diagrams
 * Daniel - Working on UML Diagrams with Harrison
 * Arthur - Working on Product Backlog
 * Yuheng - Working on User Interface Mockups
@@ -12,3 +12,22 @@
 * [Product Backlog](https://github.com/CMPUT301F20T34/Bookworm/projects/3)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T34/Bookworm/tree/master/images)
 * [Object-Oriented Analysis](https://github.com/CMPUT301F20T34/Bookworm/wiki/Object-Oriented-Analysis)
+
+## Tasks for October 21st
+* Paul
+* Harrison
+* Daniel
+* Arthur
+* Yuheng
+* Peisong
+
+### Project Pt. 3 Deliverables
+* Address any TA feedback on the previous project part.
+* Code Base of Prototype:
+* Code Documentation:
+* Test Cases:
+* Object-Oriented Design:
+* Product Backlog:
+* User Interface Mockups and Storyboard Sequences:
+* Sprint Planning and Reviews:
+* Demonstration:

@@ -19,7 +19,7 @@
 * Daniel
 * Arthur
 * Yuheng - US 08.03.01 - View book photo, US 08.02.01 Owner Delete Book Photo
-* Peisong
+* Peisong - US 06.03.01 Borrower View Borrowed Books, US 04.02.01 Borrower View Requested Books, US 05.04.01 Borrower View Requested & Accepted
 
 ### Project Pt. 3 Deliverables
 * Address any TA feedback on the previous project part.

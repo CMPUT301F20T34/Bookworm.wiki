@@ -14,7 +14,7 @@
 * [Object-Oriented Analysis](https://github.com/CMPUT301F20T34/Bookworm/wiki/Object-Oriented-Analysis)
 
 ## Tasks for October 22nd
-* Paul - US 02.01.01 User Username & Contact Info
+* Paul - US 02.01.01 User Username & Contact Info, US 01.01.01 - Add Book Container
 * Harrison - Extra #1: Firestore Schema & Connection
 * Daniel
 * Arthur

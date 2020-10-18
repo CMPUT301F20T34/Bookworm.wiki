@@ -19,7 +19,7 @@
 * Daniel
 * Arthur
 * Yuheng
-* Peisong - US 01.07.01 - Add Deleting Functionality to Book Display
+* Peisong
 
 ### Project Pt. 3 Deliverables
 * Address any TA feedback on the previous project part.

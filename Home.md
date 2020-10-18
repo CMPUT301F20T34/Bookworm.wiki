@@ -18,7 +18,7 @@
 * Harrison - Extra #1: Firestore Schema & Connection
 * Daniel
 * Arthur
-* Yuheng - US 08.03.01 - View book photo
+* Yuheng - US 08.03.01 - View book photo, US 08.02.01 Owner Delete Book Photo
 * Peisong
 
 ### Project Pt. 3 Deliverables

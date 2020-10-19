@@ -15,7 +15,7 @@
 
 ## Tasks for October 22nd
 * Paul - US 02.01.01 User Username & Contact Info, US 01.01.01 - Add Book Container
-* Harrison - Extra #1: Firestore Schema & Connection
+* Harrison - Extra #1: Firestore Schema & Connection, 
 * Daniel
 * Arthur
 * Yuheng - US 08.03.01 - View book photo, US 08.02.01 Owner Delete Book Photo

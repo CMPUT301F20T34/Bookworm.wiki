@@ -25,7 +25,7 @@
 * Paul - 
 * Harrison - Created Database object for handling anything firebase related and added methods for writing/updating/deleting books as well as querying a collection.
 * Daniel
-* Arthur - Parts of OwnerBooklistActivity, AddBookActivity, and EditBookActivity which covered US 01.01.01 - Add Book Container, US 01.04.01 - Add List-like Display for books, US 01.06.01 - Add Editing Functionality to Book Display, and US 01.07.01 - Add Deleting Functionality to Book Display.
+* Arthur - Parts of OwnerBooklistActivity, AddBookActivity, and EditBookActivity which covers US 01.01.01 - Add Book Container, US 01.04.01 - Add List-like Display for books, US 01.06.01 - Add Editing Functionality to Book Display, and US 01.07.01 - Add Deleting Functionality to Book Display.
 * Yuheng - 
 * Peisong -
 

@@ -21,6 +21,14 @@
 * Yuheng - US 08.03.01 - View book photo, US 08.02.01 Owner Delete Book Photo
 * Peisong - US 06.03.01 Borrower View Borrowed Books, US 04.02.01 Borrower View Requested Books, US 05.04.01 Borrower View Requested & Accepted
 
+## Tasks for October 29nd
+* Paul - 
+* Harrison - Created Database object for handling anything firebase related and added methods for writing/updating/deleting books as well as querying a collection.
+* Daniel
+* Arthur
+* Yuheng - 
+* Peisong -
+
 ### Project Pt. 3 Deliverables
 * Address any TA feedback on the previous project part.
 * Code Base of Prototype:

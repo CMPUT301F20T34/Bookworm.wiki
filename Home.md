@@ -17,7 +17,7 @@
 * Paul - US 02.01.01 User Username & Contact Info, US 01.01.01 - Add Book Container
 * Harrison - Extra #1: Firestore Schema & Connection, 
 * Daniel
-* Arthur
+* Arthur - US 01.01.01 - Add Book Container, US 01.04.01 - Add List-like Display for books, US 01.06.01 - Add Editing Functionality to Book Display, and US 01.07.01 - Add Deleting Functionality to Book Display
 * Yuheng - US 08.03.01 - View book photo, US 08.02.01 Owner Delete Book Photo
 * Peisong - US 06.03.01 Borrower View Borrowed Books, US 04.02.01 Borrower View Requested Books, US 05.04.01 Borrower View Requested & Accepted
 
@@ -25,7 +25,7 @@
 * Paul - 
 * Harrison - Created Database object for handling anything firebase related and added methods for writing/updating/deleting books as well as querying a collection.
 * Daniel
-* Arthur
+* Arthur - Parts of OwnerBooklistActivity, AddBookActivity, and EditBookActivity which covered US 01.01.01 - Add Book Container, US 01.04.01 - Add List-like Display for books, US 01.06.01 - Add Editing Functionality to Book Display, and US 01.07.01 - Add Deleting Functionality to Book Display.
 * Yuheng - 
 * Peisong -
 

@@ -29,6 +29,14 @@
 * Yuheng - 
 * Peisong -
 
+## Tasks for November 5th
+* Paul - 
+* Harrison - Write final database tests, clean up code and verify everything is commented as needed, update UML diagram.
+* Daniel
+* Arthur - 
+* Yuheng - 
+* Peisong -
+
 ### Project Pt. 3 Deliverables
 * Address any TA feedback on the previous project part.
 * Code Base of Prototype:

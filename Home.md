@@ -31,7 +31,7 @@
 
 ## Tasks for November 5th
 * Paul - 
-* Harrison - Write final database tests, clean up code and verify everything is commented as needed, update UML diagram.
+* Harrison - Add keyword search, write final database tests, clean up code and verify everything is commented as needed, update UML diagram.
 * Daniel
 * Arthur - 
 * Yuheng - 

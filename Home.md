@@ -16,7 +16,7 @@
 ## Tasks for October 22nd
 * Paul - US 02.01.01 User Username & Contact Info, US 01.01.01 - Add Book Container
 * Harrison - Extra #1: Firestore Schema & Connection, 
-* Daniel
+* Daniel - US 02.02.01 - Edit View for Contact information, US 02.03.01 View for Contact Information
 * Arthur - US 01.01.01 - Add Book Container, US 01.04.01 - Add List-like Display for books, US 01.06.01 - Add Editing Functionality to Book Display, and US 01.07.01 - Add Deleting Functionality to Book Display
 * Yuheng - US 08.03.01 - View book photo, US 08.02.01 Owner Delete Book Photo
 * Peisong - US 06.03.01 Borrower View Borrowed Books, US 04.02.01 Borrower View Requested Books, US 05.04.01 Borrower View Requested & Accepted
@@ -24,7 +24,7 @@
 ## Tasks for October 29nd
 * Paul - 
 * Harrison - Created Database object for handling anything firebase related and added methods for writing/updating/deleting books as well as querying a collection.
-* Daniel
+* Daniel - Setup layouts, activity classes, basic functionality and basic unit tests
 * Arthur - Parts of OwnerBooklistActivity, AddBookActivity, and EditBookActivity which covers US 01.01.01 - Add Book Container, US 01.04.01 - Add List-like Display for books, US 01.06.01 - Add Editing Functionality to Book Display, and US 01.07.01 - Add Deleting Functionality to Book Display.
 * Yuheng - 
 * Peisong -
@@ -32,7 +32,7 @@
 ## Tasks for November 5th
 * Paul - 
 * Harrison - Add keyword search, write final database tests, clean up code and verify everything is commented as needed, update UML diagram.
-* Daniel
+* Daniel - Finished layout, activity class functionality with database, full unit tests
 * Arthur - 
 * Yuheng - 
 * Peisong -

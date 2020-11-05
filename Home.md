@@ -31,7 +31,7 @@
 
 ## Tasks for November 5th
 * Paul - 
-* Harrison - Add keyword search, write final database tests, clean up code and verify everything is commented as needed, update UML diagram.
+* Harrison - US 03.02.01 Borrower Search Results, US 03.01.01 Borrower Specify Keyword, write final database tests, clean up code and verify everything is commented as needed, update UML diagram.
 * Daniel - Finished layout, activity class functionality with database, full unit tests
 * Arthur - 
 * Yuheng - 

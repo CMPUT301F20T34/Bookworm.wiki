@@ -40,7 +40,7 @@
 ### Project Pt. 3 Deliverables
 * Address any TA feedback on the previous project part.
 * Code Base of Prototype:
-* Code Documentation:
+* [Code Documentation](https://github.com/CMPUT301F20T34/Bookworm/tree/master/Bookworm/javadoc/com/example/bookworm)
 * Test Cases:
 * [Object Oriented Design](https://github.com/CMPUT301F20T34/Bookworm/wiki/Project-Part-3-UML-Diagram)
 * Product Backlog:

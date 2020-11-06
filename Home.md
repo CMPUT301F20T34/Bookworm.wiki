@@ -42,7 +42,7 @@
 * Code Base of Prototype:
 * Code Documentation:
 * Test Cases:
-* Object-Oriented Design:
+* [Object Oriented Design](https://github.com/CMPUT301F20T34/Bookworm/wiki/Project-Part-3-UML-Diagram)
 * Product Backlog:
 * User Interface Mockups and Storyboard Sequences:
 * Sprint Planning and Reviews:

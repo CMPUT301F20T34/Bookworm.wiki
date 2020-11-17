@@ -33,7 +33,7 @@
 * Paul - 
 * Harrison - US 03.02.01 Borrower Search Results, US 03.01.01 Borrower Specify Keyword, write final database tests, clean up code and verify everything is commented as needed, update UML diagram.
 * Daniel - Finished layout, activity class functionality with database, full unit tests
-* Arthur - 
+* Arthur - Test code for US 01.01.01 - Add Book Container, US 01.04.01 - Add List-like Display for books, US 01.06.01 - Add Editing Functionality to Book Display, and US 01.07.01 - Add Deleting Functionality to Book Display
 * Yuheng - 
 * Peisong -
 

@@ -26,7 +26,7 @@
 * Harrison - Created Database object for handling anything firebase related and added methods for writing/updating/deleting books as well as querying a collection.
 * Daniel - Setup layouts, activity classes, basic functionality and basic unit tests
 * Arthur - Parts of OwnerBooklistActivity, AddBookActivity, and EditBookActivity which covers US 01.01.01 - Add Book Container, US 01.04.01 - Add List-like Display for books, US 01.06.01 - Add Editing Functionality to Book Display, and US 01.07.01 - Add Deleting Functionality to Book Display.
-* Yuheng - 
+* Yuheng - US 08.01.01 - Add book photo
 * Peisong -
 
 ## Tasks for November 5th

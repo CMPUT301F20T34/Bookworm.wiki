@@ -22,7 +22,7 @@
 * Peisong - US 06.03.01 Borrower View Borrowed Books, US 04.02.01 Borrower View Requested Books, US 05.04.01 Borrower View Requested & Accepted
 
 ## Tasks for October 29nd
-* Paul - 
+* Paul - Extra #2: Login and Signup screen for users; US 02.01.01 User Username & Contact Info
 * Harrison - Created Database object for handling anything firebase related and added methods for writing/updating/deleting books as well as querying a collection.
 * Daniel - Setup layouts, activity classes, basic functionality and basic unit tests
 * Arthur - Parts of OwnerBooklistActivity, AddBookActivity, and EditBookActivity which covers US 01.01.01 - Add Book Container, US 01.04.01 - Add List-like Display for books, US 01.06.01 - Add Editing Functionality to Book Display, and US 01.07.01 - Add Deleting Functionality to Book Display.
@@ -30,7 +30,7 @@
 * Peisong -
 
 ## Tasks for November 5th
-* Paul - 
+* Paul - US 04.02.01 Borrower View Requested Books; US 04.01.01 Borrower Request; 
 * Harrison - US 03.02.01 Borrower Search Results, US 03.01.01 Borrower Specify Keyword, write final database tests, clean up code and verify everything is commented as needed, update UML diagram.
 * Daniel - Finished layout, activity class functionality with database, full unit tests
 * Arthur - Test code for US 01.01.01 - Add Book Container, US 01.04.01 - Add List-like Display for books, US 01.06.01 - Add Editing Functionality to Book Display, and US 01.07.01 - Add Deleting Functionality to Book Display

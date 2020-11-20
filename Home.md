@@ -37,6 +37,15 @@
 * Yuheng - User Interface Mockups and storyboard sequences
 * Peisong - User Interface Mockups and storyboard sequences; Test cases
 
+## Tasks for November 26th
+* Paul - 
+* Harrison - Add actions after scanning barcodes for owner/borrowers.
+* Daniel -
+* Arthur - 
+* Yuheng - 
+* Peisong - 
+
+
 ### Project Pt. 3 Deliverables
 * Address any TA feedback on the previous project part.
 * Code Base of Prototype:

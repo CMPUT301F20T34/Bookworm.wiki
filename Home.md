@@ -37,15 +37,6 @@
 * Yuheng - User Interface Mockups and storyboard sequences
 * Peisong - User Interface Mockups and storyboard sequences; Test cases
 
-## Tasks for November 26th
-* Paul - 
-* Harrison - Add actions after scanning barcodes for owner/borrowers.
-* Daniel -
-* Arthur - 
-* Yuheng - 
-* Peisong - 
-
-
 ### Project Pt. 3 Deliverables
 * Address any TA feedback on the previous project part.
 * Code Base of Prototype:
@@ -56,3 +47,19 @@
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T34/Bookworm/wiki/Part-3-Storyboard)
 * Sprint Planning and Reviews:
 * Demonstration:
+
+## Tasks for November 19th
+* Paul - 
+* Harrison - Add the ability to scan barcodes.
+* Daniel -
+* Arthur - 
+* Yuheng - 
+* Peisong - 
+
+## Tasks for November 26th
+* Paul - 
+* Harrison - Added actions associated with scanning barcodes for owners/borrowers and viewing books. Edited video and updated UML diagram.
+* Daniel -
+* Arthur - 
+* Yuheng - 
+* Peisong - 

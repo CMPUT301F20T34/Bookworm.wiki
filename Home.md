@@ -53,7 +53,7 @@
 * Harrison - Add the ability to scan barcodes.
 * Daniel -
 * Arthur - 
-* Yuheng - US 09.01.01 Owner for Maps and create test for it
+* Yuheng - US 09.01.01 Map for Owners and create test for it
 * Peisong - 
 
 ## Tasks for November 26th

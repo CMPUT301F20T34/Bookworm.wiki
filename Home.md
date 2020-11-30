@@ -54,7 +54,7 @@
 * Daniel - Created unit test for barcode scanning.
 * Arthur - US 09.02.01 - Map for Borrower
 * Yuheng - US 09.01.01 Map for Owners and create test for it
-* Peisong - 
+* Peisong - US 01.05.01 - Add Status Filter to Book Display. Help with Yuheng to improve the map feature for owners.
 
 ## Tasks for November 26th
 * Paul - Writing notification alerts, general checks for ease of use.
@@ -62,7 +62,7 @@
 * Daniel - Finished unit test for all barcode scans, recorded audio for video.
 * Arthur - Intent test for US 09.02.01 - Map for Borrower and troubleshooting issues with map activites.
 * Yuheng - User Interface Mockups and storyboard sequences
-* Peisong - 
+* Peisong - Add test for the filter. Help with Yuheng to update the StoryBoard sequences and interface mockups.
 
 ### Project Pt. 4 Deliverables
 * Address any TA feedback on the previous project part.

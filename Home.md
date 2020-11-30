@@ -53,7 +53,7 @@
 * Harrison - Add the ability to scan barcodes.
 * Daniel -
 * Arthur - 
-* Yuheng - 
+* Yuheng - US 09.01.01 Owner for Maps and create test for it
 * Peisong - 
 
 ## Tasks for November 26th
@@ -61,7 +61,7 @@
 * Harrison - Added actions associated with scanning barcodes for owners/borrowers and viewing books. Edited video and updated UML diagram.
 * Daniel -
 * Arthur - 
-* Yuheng - 
+* Yuheng - User Interface Mockups and storyboard sequences
 * Peisong - 
 
 ### Project Pt. 4 Deliverables

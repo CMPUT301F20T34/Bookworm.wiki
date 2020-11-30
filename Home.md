@@ -71,6 +71,6 @@
 * Test Cases
 * [Object Oriented Design](https://github.com/CMPUT301F20T34/Bookworm/wiki/Project-Part-4-UML-Diagram)
 * Product Backlog
-* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T34/Bookworm/wiki/Part-3-Storyboard)
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T34/Bookworm/wiki/User-Interface-Mockups-and-Storyboard-Sequences-Part-4)
 * Sprint Planning and Reviews
 * [Demonstration](https://github.com/CMPUT301F20T34/Bookworm/blob/master/images/Bookworm%20Video%20Demo%20v2.mp4)

@@ -51,7 +51,7 @@
 ## Tasks for November 19th
 * Paul - Writing notification alerts, general checks for ease of use.
 * Harrison - Add the ability to scan barcodes.
-* Daniel -
+* Daniel - Created unit test for barcode scanning.
 * Arthur - 
 * Yuheng - US 09.01.01 Map for Owners and create test for it
 * Peisong - 
@@ -59,7 +59,7 @@
 ## Tasks for November 26th
 * Paul - Writing notification alerts, general checks for ease of use.
 * Harrison - Added actions associated with scanning barcodes for owners/borrowers and viewing books. Edited video and updated UML diagram.
-* Daniel -
+* Daniel - Finished unit test for all barcode scans, recorded audio for video.
 * Arthur - 
 * Yuheng - User Interface Mockups and storyboard sequences
 * Peisong - 

@@ -49,7 +49,7 @@
 * Demonstration:
 
 ## Tasks for November 19th
-* Paul - 
+* Paul - Writing notification alerts, general checks for ease of use.
 * Harrison - Add the ability to scan barcodes.
 * Daniel -
 * Arthur - 
@@ -57,7 +57,7 @@
 * Peisong - 
 
 ## Tasks for November 26th
-* Paul - 
+* Paul - Writing notification alerts, general checks for ease of use.
 * Harrison - Added actions associated with scanning barcodes for owners/borrowers and viewing books. Edited video and updated UML diagram.
 * Daniel -
 * Arthur - 

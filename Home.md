@@ -52,7 +52,7 @@
 * Paul - Writing notification alerts, general checks for ease of use.
 * Harrison - Add the ability to scan barcodes.
 * Daniel - Created unit test for barcode scanning.
-* Arthur - 
+* Arthur - US 09.02.01 - Map for Borrower
 * Yuheng - US 09.01.01 Map for Owners and create test for it
 * Peisong - 
 
@@ -60,7 +60,7 @@
 * Paul - Writing notification alerts, general checks for ease of use.
 * Harrison - Added actions associated with scanning barcodes for owners/borrowers and viewing books. Edited video and updated UML diagram.
 * Daniel - Finished unit test for all barcode scans, recorded audio for video.
-* Arthur - 
+* Arthur - Intent test for US 09.02.01 - Map for Borrower and troubleshooting issues with map activites.
 * Yuheng - User Interface Mockups and storyboard sequences
 * Peisong - 
 

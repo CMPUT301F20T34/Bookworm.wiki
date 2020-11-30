@@ -63,3 +63,14 @@
 * Arthur - 
 * Yuheng - 
 * Peisong - 
+
+### Project Pt. 4 Deliverables
+* Address any TA feedback on the previous project part.
+* Code Base of Prototype
+* [Code Documentation](https://github.com/CMPUT301F20T34/Bookworm/tree/master/Bookworm/javadoc/com/example/bookworm)
+* Test Cases
+* [Object Oriented Design](https://github.com/CMPUT301F20T34/Bookworm/wiki/Project-Part-3-UML-Diagram)
+* Product Backlog
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T34/Bookworm/wiki/Part-3-Storyboard)
+* Sprint Planning and Reviews
+* Demonstration

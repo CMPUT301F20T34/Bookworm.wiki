@@ -73,4 +73,4 @@
 * Product Backlog
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T34/Bookworm/wiki/Part-3-Storyboard)
 * Sprint Planning and Reviews
-* Demonstration
+* [Demonstration](https://github.com/CMPUT301F20T34/Bookworm/blob/master/images/Bookworm%20Demo%20Tape%20Version%201.mp4)
